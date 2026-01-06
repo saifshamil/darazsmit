@@ -1,8 +1,8 @@
-
+import { RiShoppingCartLine } from "@remixicon/react";
 const Navbar = () => {
   return (
     <>
-    <div className="bg-[#F85605] h-30">
+    <div className="bg-[#FD431A] h-30">
       <ul className="flex justify-around pl-150">
         <li>SAVE MORE ON APP</li>
         <li>SELL ON DARAZ</li>
@@ -14,6 +14,7 @@ const Navbar = () => {
       <div className="flex">
         <img className=" w-40 h-30 -mt-7 ml-70" src="./images/logo.jfif" alt="logo" />
         <input placeholder="Search in daraz" className="bg-white w-200 ml-70 h-10 mt-6" type="text" />
+        <RiShoppingCartLine className="text-white w-10 h-10 mt-6 ml-5" />
       </div>
     </div>
  </> )

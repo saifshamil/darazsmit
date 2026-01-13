@@ -1,9 +1,68 @@
-import React from 'react'
+import Cards from "./cards/Cards"
 
 export default function FlashSale() {
+
+          const products = [
+    {
+      image: '/images/card1.avif',
+      title: 'Washing Machine',
+      price: 'Rs.42,900',
+      oldPrice: 'Rs.49,000',
+      discount: '-12%'
+    },
+    {
+      image:'/images/card2.avif',
+      title: 'Air Bads',
+      price: 'Rs.18,750',
+      oldPrice: 'Rs.22,000',
+      discount: '-15%'
+    },
+    {
+      image: '/images/card3.avif',
+      title: 'Women Bags',
+      price: 'Rs.2,499',
+      oldPrice: 'Rs.2,999',
+      discount: '-17%'
+    },
+    {
+      image: '/images/card4.avif',
+      title: 'YM Traders Pack of 12 pieces',
+      price: 'Rs.12,300',
+      oldPrice: 'Rs.14,000',
+      discount: '-12%'
+    },
+    {
+      image: '/images/card5.avif',
+      title: 'Tea Whitener - NESTLE EVERYDAY Powder 850g',
+      price: 'Rs.3,150',
+      oldPrice: 'Rs.3,500',
+      discount: '-10%'
+    },
+         {
+      image: '/images/card6.avif',
+      title: 'Tea Whitener - NESTLE EVERYDAY Powder 850g',
+      price: 'Rs.3,150',
+      oldPrice: 'Rs.3,500',
+      discount: '-10%'
+    }]
   return (
-    <section>
-      <h2>Flash Sale (placeholder)</h2>
-    </section>
-  )
+
+    <>
+    <h1 className="mt-15 text-3xl ml-90 mb-2">Flash Sales</h1>
+     <div className="bg-slate-300 w-300 h-100 m-auto">
+      
+        <div className='h-20 border-b border-slate-500 flex justify-between items-center '>
+           <h1 className='text-[#FD431A] text-xl ml-5'>On Sale Now</h1>
+           <h1 className='text-[#FD431A] text-xl mr-5'>SHOP ALL PRODUCTS</h1>
+
+        </div>
+
+
+             <div className="grid grid-cols-6 row-3 h-100">
+            {products.map((p, i) => (
+              <Cards key={i} {...p} />
+            ))}
+          </div>
+        </div>
+  </>)
 }

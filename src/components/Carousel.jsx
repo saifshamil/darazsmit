@@ -26,7 +26,7 @@ const Carousel = ({ autoplay = true, autoplayInterval = 2000 }) => {
   const prev = () => setCurrentSlide((s) => (s - 1 + slides.length) % slides.length);
 
   return (
-    <div className="carousel-container relative w-300 overflow-hidden ml-82.5">
+    <div className="carousel-container relative w-300 overflow-hidden ml-87">
       <div
         ref={trackRef}
         className="flex transition-transform duration-500 ease-in-out"

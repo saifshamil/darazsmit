@@ -5,7 +5,7 @@ import Categories from './components/Categories'
 import JustForYou from './components/JustForYou'
 import LoadMore from './components/LoadMore'
 import PayMethod from './components/PayMethod'
-import Text from './components/text'
+import Text from './components/Text'
 
 import './App.css'
 
